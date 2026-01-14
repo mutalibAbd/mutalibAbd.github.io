@@ -1,0 +1,24 @@
+<svg width="640" height="480" viewBox="0 0 640 480" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="80" x2="520" y2="400" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="g" x1="220" y1="140" x2="420" y2="340" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#2563EB"/>
+      <stop offset="1" stop-color="#0EA5E9"/>
+    </linearGradient>
+    <clipPath id="rounded">
+      <rect x="60" y="40" width="520" height="400" rx="36"/>
+    </clipPath>
+  </defs>
+  <rect x="60" y="40" width="520" height="400" rx="36" fill="white" stroke="#E2E8F0" stroke-width="4"/>
+  <g clip-path="url(#rounded)">
+    <circle cx="320" cy="240" r="220" fill="url(#bg)"/>
+    <circle cx="320" cy="200" r="96" fill="#E2E8F0"/>
+    <path d="M320 114c-44 0-80 36-80 80 0 36 23 66 55 76-12 6-26 9-40 9-38 0-72-22-87-56-7 14-11 30-11 46 0 64 52 116 116 116s116-52 116-116c0-17-4-33-11-47-15 35-49 58-88 58-15 0-29-3-42-9 33-9 56-40 56-77 0-4 0-8-1-12 5-1 10-3 14-6 9-6 15-16 15-27 0-13-7-26-18-32-6-3-13-5-20-5Z" fill="url(#g)"/>
+    <path d="M242 321c18-29 48-47 81-47s63 18 81 47c-22 25-54 41-90 41s-68-16-90-41Z" fill="#0B3CA8"/>
+    <rect x="210" y="132" width="220" height="176" rx="88" fill="url(#g)" fill-opacity="0.16"/>
+  </g>
+  <rect x="92" y="72" width="456" height="336" rx="24" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="12 14"/>
+</svg>
